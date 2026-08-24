@@ -5,6 +5,9 @@ ___
 
 Work in progress, to be added to next release notes.
 
+### v0.5.12
+* Bump luau-regexp dependency from 0.2.0 to 0.3.0. (2026-08-21)
+
 ### v0.5.11
 * Will now use rotriever registry. ([#150](https://github.com/Roblox/roact-navigation-internal/issues/150))
 
